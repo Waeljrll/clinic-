@@ -21,4 +21,5 @@ A powerful Full-stack web application built with **Laravel** to manage clinic op
 ## ⚙️ Installation
 1. Clone the repo:
    ```bash
+   git clone [https://github.com/Waeljrll/clinic-.git](https://github.com/Waeljrll/clinic-.git)
   
